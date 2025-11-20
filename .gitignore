@@ -1,0 +1,54 @@
+# Dependencias
+node_modules/
+package-lock.json
+yarn.lock
+
+# Variables de entorno
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Carpetas de desarrollo
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de depuración
+.nyc_output/
+coverage/
+
+# Archivos de entorno local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Carpetas de carga
+uploads/
+!uploads/.gitkeep
+
+# Carpetas de caché
+.cache/
+.temp/
+.tmp/
+
+# Dependencias de pruebas
+coverage/
+.nyc_output/
